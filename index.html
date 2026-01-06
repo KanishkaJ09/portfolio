@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanishka J | Portfolio</title>
+
+<style>
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== ANIMATED BACKGROUND ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #6581BE, #6a5acd, #4b6cb7, #182848);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    color: #fff;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== PARTICLES ===== */
+.particles span {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 50%;
+    animation: float 10s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* ===== SECTION ===== */
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-left: 5px solid #fff;
+    padding-left: 10px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* ===== SKILLS ===== */
+.skills span {
+    display: inline-block;
+    background: rgba(255,255,255,0.25);
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin: 8px 6px 0 0;
+    font-size: 14px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    opacity: 0.85;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width: 768px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PARTICLES -->
+<div class="particles">
+    <span style="left:10%; animation-delay:0s"></span>
+    <span style="left:20%; animation-delay:2s"></span>
+    <span style="left:35%; animation-delay:4s"></span>
+    <span style="left:50%; animation-delay:1s"></span>
+    <span style="left:65%; animation-delay:3s"></span>
+    <span style="left:80%; animation-delay:5s"></span>
+    <span style="left:90%; animation-delay:6s"></span>
+</div>
+
+<div class="container">
+
+<header>
+    <h1>Kanishka J</h1>
+    <p>Computer Science Student | Web Developer | Python & SQL</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        Motivated Computer Science student with strong skills in Python, SQL,
+        web development, and data structures. Passionate about building
+        efficient and user-friendly applications.
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        <strong>B.Sc Computer Science (2023 – 2026)</strong><br>
+        PSGR Krishnammal College for Women<br>
+        CGPA: 8.13
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="card">
+        <strong>Road Rules Management System</strong><br>
+        Managed traffic violation data using SQL for efficient handling.<br><br>
+        <strong>Language Learning Portal</strong><br>
+        Designed a registration-based learning website using HTML & CSS.
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="card skills">
+        <span>Python</span>
+        <span>SQL & DBMS</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java (Basic)</span>
+        <span>Data Structures</span>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="card">
+        📧 kanishjawahar09@gmail.com<br>
+        📞 8778678936<br>
+        🔗 LinkedIn: linkedin.com/in/kanishka-jawahar
+    </div>
+</section>
+
+<footer>
+    © 2026 Kanishka J | Portfolio
+</footer>
+
+</div>
+
+</body>
+</html>
